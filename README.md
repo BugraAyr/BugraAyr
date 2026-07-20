@@ -24,19 +24,7 @@ Akademik gelişimimi pratik projelerle desteklemeyi, teorik bilgiyi gerçek dün
 - **Veri Analizi**
 - **Network Technologies**
 
-## Kullandığım Teknolojiler
 
-- **Programlama Dilleri:** Python, C, C#, SQL, C++
-- **Yapay Zeka / Veri Bilimi:** NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch
-- **Siber Güvenlik / Ağ:** Wireshark, Network Analysis, Traffic Inspection
-- **Veritabanı:** SQL Server, MySQL
-- **Diğer Araçlar:** Git, GitHub, Visual Studio, VS Code, Docker, Linux
-
-## Şu Anda Odaklandığım Konular
-
-- Siber güvenlik problemlerine yönelik derin öğrenme tabanlı çözümler geliştirmek
-- Adversarial saldırıların derin öğrenme modelleri üzerindeki etkilerini incelemek
-- Daha güvenilir, dayanıklı ve açıklanabilir yapay zeka sistemleri üzerine çalışmak
 
 ## Hedefim
 
