@@ -2,7 +2,7 @@
 
 # Merhaba, Ben Buğra 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%8E%93;Siber+G%C3%BCvenlik+%C3%97+Yapay+Zeka+%F0%9F%94%90%F0%9F%A4%96;Adversarial+Attack+%26+Defense+%F0%9F%9B%A1%EF%B8%8F;Derin+%C3%96%C4%9Frenme+%26+LLM+Meraklisi+%F0%9F%A7%A0)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+%C3%96%C4%9Frencisi+%F0%9F%8E%93;Siber+G%C3%BCvenlik+%C3%97+Yapay+Zeka+%F0%9F%94%90%F0%9F%A4%96;A%C4%9F+G%C3%BCvenli%C4%9Fi+%26+Sald%C4%B1r%C4%B1+Tespiti+%F0%9F%9B%A1%EF%B8%8F;Derin+%C3%96%C4%9Frenme+%26+LLM+Merakl%C4%B1s%C4%B1+%F0%9F%A7%A0)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bugraayranci)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bugraayranci55@gmail.com)
@@ -13,18 +13,18 @@
 ---
 
 Eskişehir Osmangazi Üniversitesi Bilgisayar Mühendisliği öğrencisiyim.  
-Özellikle **Siber Güvenlik** ve **Yapay Zeka** alanlarının kesişiminde projeler geliştirmeye ilgi duyuyorum. Çalışmalarımda ağırlıklı olarak **Derin Öğrenme**, **Makine Öğrenmesi**, **Ağ Güvenliği** ve **Adversarial Attack/Defense** konularına odaklanıyorum.
+Özellikle **Siber Güvenlik** ve **Yapay Zeka** alanlarının kesişiminde projeler geliştirmeye ilgi duyuyorum. Çalışmalarımda ağırlıklı olarak **Derin Öğrenme**, **Makine Öğrenmesi** ve **Ağ Güvenliği** konularına odaklanıyorum. Bunların yanında derin öğrenme modellerine yönelik **adversarial saldırılar** üzerine de çalıştım.
 
 Akademik gelişimimi pratik projelerle desteklemeyi, teorik bilgiyi gerçek dünya problemlerine uygulamayı ve sürekli yeni teknolojiler öğrenerek kendimi geliştirmeyi önemsiyorum. Özellikle güvenlik odaklı yapay zeka sistemleri, saldırı tespiti, ağ trafiği analizi ve veri odaklı çözümler üzerinde çalışmaktan keyif alıyorum.
 
 ## 🧑‍💻 Hakkımda
 
 - 🎓 Eskişehir Osmangazi Üniversitesi Bilgisayar Mühendisliği öğrencisi
-- 📄 Derin öğrenme ile **IP spoofing tespiti** üzerine hakemli dergi makalesi yayımladım
+- 📄 Derin öğrenme ile **IP spoofing tespiti** üzerine yayımlanan hakemli dergi makalesinde **ortak yazar** olarak yer aldım
 - 🔐 Siber Güvenlik ve Yapay Zeka alanlarında proje geliştiriyorum
-- 🎯 Derin öğrenme modellerine yönelik **adversarial saldırılar** ve savunma yöntemleri üzerine çalışıyorum
+- 🎯 Derin öğrenme modellerine yönelik **adversarial saldırılar** üzerine çalıştım
 - 🌐 Ağ yapıları, ağ güvenliği ve trafik analizi konularına ilgi duyuyorum
-- 🌱 Şu sıralar **Büyük Dil Modelleri (LLM)** ve ileri derin öğrenme konularında kendimi geliştiriyorum
+- 🌱 Şu sıralar **Büyük Dil Modelleri (LLM)**, ileri derin öğrenme ve **siber güvenlik** konularında kendimi geliştiriyorum
 
 ## 📄 Yayınlar
 
@@ -39,9 +39,9 @@ Akademik gelişimimi pratik projelerle desteklemeyi, teorik bilgiyi gerçek dün
 | 🤖 Yapay Zeka | 🔐 Siber Güvenlik | 🌐 Ağ & Veri |
 |:--|:--|:--|
 | Makine Öğrenmesi | Ağ Güvenliği | Network Technologies |
-| Derin Öğrenme | Adversarial Attacks & Defense | Ağ Trafiği Analizi |
-| Büyük Dil Modelleri (LLM) | Saldırı Tespiti (IDS) | Veri Analizi |
-| Görüntü İşleme | Güvenlik Odaklı YZ | Öneri Sistemleri |
+| Derin Öğrenme | Saldırı Tespiti (IDS) | Ağ Trafiği Analizi |
+| Büyük Dil Modelleri (LLM) | Güvenlik Odaklı YZ | Veri Analizi |
+| Görüntü İşleme | Adversarial Attacks | Öneri Sistemleri |
 
 ## 🛠️ Teknolojiler
 
